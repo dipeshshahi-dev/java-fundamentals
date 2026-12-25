@@ -1,4 +1,4 @@
-package basics;
+package variables_dataTypes;
 
 public class EmployeeSalary {
     public static void main (String[] args) {
